@@ -24,6 +24,9 @@
    5. Detail menu
    <img width="1146" height="775" alt="image" src="https://github.com/user-attachments/assets/47148451-1c04-4c26-9845-262f8e17d0f6" />
    
-   6. <img width="1249" height="769" alt="image" src="https://github.com/user-attachments/assets/fc872fec-d986-457e-9605-d10bec72468a" />
+   6) Tools Tambahan
+   <img width="1249" height="769" alt="image" src="https://github.com/user-attachments/assets/fc872fec-d986-457e-9605-d10bec72468a" />
+   
 5) UX (User Experiens) Project
+
 https://youtube.com/shorts/qFKPFIMrdS4?si=sU7160ernV1vwB3Q
